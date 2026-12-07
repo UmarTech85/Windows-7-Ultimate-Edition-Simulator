@@ -1,89 +1,34 @@
-# Windows-7-Ultimate-Edition-Simulator
+# Windows 7 Ultimate Edition Simulator
 
-> Modified from the upstream project: the UI refresh updates the desktop wallpaper, Aero glass surfaces, taskbar, and app icon accents. The original application features and Apache License 2.0 are retained.
+A browser-based desktop simulator inspired by Windows 7 Ultimate Edition. It recreates the desktop, taskbar, Start menu, and a collection of familiar applications in a single HTML page. This is a simulator, not a Windows operating system.
 
-Guys I Create Old Windows 7 Ultimate Edition Simulator I Need Your Support My New Simulator Project For Mobile 📱
+The interface includes a refreshed blue desktop, Aero-inspired glass surfaces, taskbar, and application icons. Original simulator features are retained. The project is distributed under the Apache License 2.0; see [LICENSE](LICENSE).
 
+## Features
 
+- Windows 7-inspired desktop, Start menu, taskbar, and live clock
+- Draggable application windows with minimize, maximize, and close controls
+- Computer Explorer with simulated folders and drives, folder search, and Back, Forward, Up, and address navigation
+- Simulated file and folder actions: create, edit, rename, copy, cut, paste, delete, restore, and permanently delete
+- Recycle Bin, simulated Local Disk (C:), DVD drive, and disk capacity
+- Notepad, Paint, Calculator, Windows Media Player-style interface, and Internet Explorer-style browser
+- Control Panel, personalization, network and system settings
+- Mobile-friendly layout and simulated shutdown
 
-**.Windows 7-Inspired Desktop And Blue Wallpaper.**
-✅ Included
+## Run locally
 
-**.Start Menu.**                                    
-✅ Included
+This is a static site and does not require a package install or build step. With Python 3 installed, run:
 
-**.Windows-Style Taskbar And Live Clock.**          
-✅ Included
+```sh
+./run.sh
+```
 
-**.Computer And Local Disk C Interface.**           
-✅ Included — browse the simulated drives and folders, search the current folder, and use Back, Forward, Up, or the address bar. Create, edit, rename, copy, cut, paste, and delete simulated folders and text files. The Recycle Bin supports restore and permanent deletion. Changes are stored in browser local storage when available; they do not affect real device files. The DVD drive and disk capacity are simulated.
+Then open <http://127.0.0.1:8000> in a browser. Alternatively, serve the project directory with any local static file server and open `index.html`.
 
-**.Recycle Bin Interface.**                         
-✅ Included
+## Use on Android
 
-**.Internet Explorer-Style Browser.**               
-✅ Included
+Open the hosted simulator in a mobile browser, or download `index.html` and open it with a browser that supports local HTML files. For the most reliable experience, serve the file over HTTP. Tap the Windows Start button to open the Start menu; tap or double-tap desktop icons to launch applications. In Computer Explorer, select an item and choose Open, or double-tap it.
 
-**.Notepad Text Editor.**                           
-✅ Included
+## Storage and safety
 
-**.Paint Drawing Application.**                     
-✅ Included
-
-**.Windows Media Player Interface.**                
-✅ Included
-
-**.Calculator.**                                    
-✅ Included
-
-**.Control Panel.**                                 
-✅ Included
-
-**.Personalization Settings.**                      
-✅ Included
-
-**.Network and System Settings.**                   
-✅ Included
-
-**.Draggable application Windows.**                 
-✅ Included
-
-**.Minimize, Maximize, And Close Buttons.**         
-✅ Included
-
-**.Mobile-Friendly Interface.**                     
-✅ Included
-
-**.Simulated Shutdown.**                            
-✅ Included
-
-
-
-# How to run it on Android 📱
-
-1.Tap The Download Link Above.
-
-2.Download The HTML File To Your Phone.
-
-3.Open Your Downloads Folder.
-
-4.Open index.html In A Web Browser,Such As Chrome And FireFox.
-
-4.Double-Tap Desktop Icons To Open Applications In You System. In Computer, select an item and use Open (or double-tap it) to browse. Files created here stay in the browser and are not real device files.
-
-5.Tap The Windows Start Button To Access The Start Menu.
-
-
-# What's New
-
-1.🖥️**UI Improvements** — Upgrade the interface to look more like Windows 7 Ultimate Edition.
-
-2.⚙️**Settings Add Features** — Add applications, Start Menu, Taskbar, desktop Icons, And Draggable, Resizable, Minimize Windows.
-
-3.💾**File System** — Add My Computer, Local Disk C, simulated storage, and Recycle Bin.
-
-4.🎵**Music Built-in Applications** — Add Notepad, Calculator, Paint, Media Player, and Other Windows-Style Applications.
-
-5.🌐**Web Browser Support** — Add a Simulated Browser With Search And Navigation.
-
-6.🛠️**Fix And Update** — Fix Existing Issues While Preserving The Current Features.
+Explorer content and supported app settings are simulated and saved in the browser's local storage when available. They are not written to your device's real file system, and the simulated drives do not represent actual storage capacity. Clearing browser site data may remove saved simulator changes.
